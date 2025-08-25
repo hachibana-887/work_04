@@ -1,0 +1,171 @@
+@charset "utf-8";
+#header {
+    background-color: #84bec5;
+}
+
+.header_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* 56 / 1920 = 0.029 */
+    padding-left: 2.9%;
+    /* 150 / 1920 = 0.078 */
+    padding-right: 7.8%;
+    padding-top: 16px;
+    position: absolute;
+    width: 100%;
+}
+
+.header_nav ul {
+    display: flex;
+    gap: 77px;
+}
+
+.logo {
+    width: 226px;
+}
+
+.header_nav a {
+    color: #fff;
+    font-family: "游ゴシック体", YuGothic, "游ゴシック Medium","Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+    font-weight: bold;
+}
+
+/* ▲ ここまでは授業内で記述 */
+
+body {
+    background-color: #e8d9bf;
+}
+
+#navigation {
+    text-align: center;
+}
+
+.main_copy_ja {
+    font-size: 82px;
+    line-height: 1.17;  /* 行間... 行間96 / フォントサイズ82 = 1.17 */
+    letter-spacing: 0.1em;  /* 文字詰め... AV項目の数値(トラッキング)100 / 1000（これは固定） = 0.1em */
+}
+
+.main_copy_en {
+    font-size: 30px;
+}
+
+.maintext_nav {
+    font-size: 23px;
+}
+
+.maintext {
+    font-size: 17px;
+    line-height: 1.47;
+}
+
+.heading_h2 img { 
+    width: auto;
+    height: 77px;
+}
+
+#about {
+    display: flex;
+    justify-content: space-between;
+}
+
+.about_us {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: aquamarine;
+}
+
+#about img {
+    width: 500px;
+    height: 560px;
+}
+
+#about h2 img {  /*メモ：ABOUT US画像を他の画像と同じサイズにするために苦労したところ...*/
+    width: auto;
+    height: 77px;
+}
+
+.maintext_box {
+    font-size: 17px;
+    max-width: 410px;
+}
+
+#menu ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+#menu ul img {
+    width: 300px;
+    height: 200px;
+}
+
+#gallery h2 img {
+    width: auto;
+    height: 77px;
+}
+
+#gallery img {
+    width: 384px;
+    height: 300px;
+}
+
+.images {
+    display: flex;
+    justify-content: space-between;
+}
+
+#event ul {
+    background-color: #fff;
+    border: 20px 20px;
+    padding: 45px 170px 50px 160px;
+    border: 3px solid #4f260b;
+}
+
+#event ul li {
+    display: flex;
+    justify-content: space-between;
+}
+
+.maps iframe {
+    width: 100%;
+    filter: grayscale(100%) invert(92%) contrast(83%);
+}
+
+#footer {
+    background-color: #fff;
+    padding-bottom: 1.9%; /* ?? 下からの距離H80 / アートボードのH4200 = 0.019 ?? */
+}
+
+#footer img {
+    width: auto;
+    height: 50px;
+}
+
+.footer_inner {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.copy {
+    text-align: center;
+}
+
+section {
+    max-width: 1000px;
+    margin: auto;
+}
+
+#fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    margin: 20px;
+    width: 125px;
+}
+
