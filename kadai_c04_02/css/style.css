@@ -1,0 +1,233 @@
+@charset "utf-8";
+#header {
+    background-color: #84bec5;
+}
+
+.wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+.header_inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* 56 / 1920 = 0.029 */
+    padding-left: 2.9%;
+    /* 150 / 1920 = 0.078 */
+    padding-right: 7.8%;
+    padding-top: 16px;
+    position: absolute;
+    width: 100%;
+}
+
+.header_nav ul {
+    display: flex;
+    gap: 77px;
+}
+
+.logo {
+    width: 226px;
+}
+
+.header_nav a {
+    color: #fff;
+    font-family: "游ゴシック体", YuGothic, "游ゴシック Medium","Yu Gothic Medium", "游ゴシック", "Yu Gothic", sans-serif;
+    font-weight: bold;
+}
+
+/* ▲ ここまでは授業内で記述 */
+
+body {
+    background-color: #e8d9bf;
+}
+
+#navigation {
+    text-align: center;
+    margin: 100px auto;
+}
+
+.main_copy_en {
+    font-size: 30px;
+}
+
+.main_copy_ja {
+    font-size: 82px;
+    line-height: 1.17;  /* 行間... フォントサイズ82 / 行間96 = 1.17 */
+    letter-spacing: 0.1em;  /* 文字詰め... AV項目の数値(トラッキング)100 / 1000（これは固定） = 0.1em */
+    margin: 50px 0 40px 0;
+}
+
+.maintext_nav {
+    font-size: 23px;
+    line-height: 1.65;
+}
+
+.maintext {
+    font-size: 17px;
+    line-height: 1.47;
+}
+
+.heading_h2 {
+    text-align: center;
+}
+
+.heading_h2 img { 
+    width: auto;
+    height: 77px;
+}
+
+#about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 95px;
+}
+
+.about_us{
+    padding-left: 80px;
+}
+
+.about_us .heading_h2{
+    margin-bottom: 48px;
+    text-align: left;
+}
+
+.about_us-hero {
+    font-size: 44px;
+    margin-bottom: 23px;
+}
+
+.about_us .maintext_box {
+    line-height: 1.625;
+}
+
+#about img {
+    width: 50%;
+}
+
+#about h2 img {  /*メモ：ABOUT US画像を他の画像と同じサイズにするために苦労したところ...*/
+    width: auto;
+    height: 77px;
+}
+
+.maintext_box {
+    font-size: 17px;
+    max-width: 410px;
+}
+
+.heading_h3 {
+    font-size: 38px;
+    color: #d30202;
+    margin: -20px 0 20px 10px;
+}
+
+#menu {
+    margin-bottom: 90px;
+}
+
+#menu ul {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 45px;
+}
+
+#menu li {
+    width: 30%;
+}
+
+#menu p {
+    line-height: 1.47;
+}
+
+#gallery {
+    margin-bottom: 60px;
+}
+
+#gallery h2 img {
+    width: auto;
+    height: 77px;
+}
+
+#gallery img {
+    width: 20%;
+}
+
+.images {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+
+#event {
+    margin-bottom: 80px;
+}
+
+#event ul {
+    background-color: #fff;
+    border: 3px solid #4f260b;
+    font-size: 23px;
+    padding: 40px 0;
+    margin-top: 40px;
+}
+
+#event ul li {
+    display: flex;
+    max-width: 680px;
+    margin: 0 auto;
+    gap: 45px;
+}
+
+#event ul li:first-child,
+#event ul li:nth-child(2) {
+    padding-bottom: 23px;
+}
+
+#event ul li a {
+    border-bottom: 2px solid #4f260b;
+}
+
+.maps {
+    margin-top: 45px;
+}
+
+.maps iframe {
+    width: 100%;
+    filter: grayscale(100%) invert(92%) contrast(83%);
+}
+
+#footer {
+    background-color: #fff;
+    padding: 80px 0;
+}
+
+#footer img {
+    width: auto;
+    height: 50px;
+}
+
+.footer_inner {
+    display: flex;
+    justify-content: left;
+    gap: 50px;
+    margin-bottom: 80px;
+}
+
+.footer_inner p {
+    line-height: 1.9;
+}
+
+.copyright {
+    text-align: center;
+}
+
+
+#fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    margin: 20px;
+    width: 125px;
+}
+
